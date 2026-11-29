@@ -148,6 +148,7 @@
 
   backdrop-filter: blur(5px);
 }
+btn
 .package__info {
   display: flex;
   gap: 15px;
