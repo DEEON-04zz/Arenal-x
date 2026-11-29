@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RUZTY BURGUERZ</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <nav class="navigator_iv">
+        <div class="nav__container">
+          <a href="#inicio" class="nav__logo_rusty"> rusty burguerz
+          <img src="./img/rustylogo.png" alt="">
+          </a>
+          <ul class="nav__list">
+            <li class="nav__item_rusty"><a href="#nosotros" class="navi__link">Sobre Nosotros</a></li>
+            <li class="nav__item_rusty"><a href="#menu" class="navi__link">Nuestro Menu</a></li>
+            <li class="nav__item_rusty"><a href="#opiniones" class="navi__link">Opiniones</a></li>
+            <li class="nav__item_rusty"><a href="contacto" class="navi__link">Contacto</a></li>
+            <li class="nav__item_rusty"><a href="Divisa" class="navi__link">Promociones</a></li>
+            <li class="nav__item_rusty"><a href="#" class="navi__link btn__unirse" id="btnUnirse">Registrate</a></li>
+          </ul>
+        </div>
+      </nav>
+      </header>
+      <section class="page1__rusty_hero" id="inicio">
+        <div class="container__page1">
+          <h1>RUSTY BURGUERZZ</h1>
+                  <p>El sabor que no olvidás</p>
+                        <a href="#menu" class="btn__hero">Ver Menú</a>
+
+        </div>
+      </section>
+<section class="nosotros" id="nosotros">
+  <div class="nosotros__container">
+    <div class="nosotros__texto">
+      <h2>Sobre Nosotros</h2>
+      <p>Cada burger es preparada al momento, sin congelados, sin atajos.
+        Rusty Burguezz nació en una cocina pequeña con una idea grande: hacer la mejor burger de Guanacaste. Sin congelados, sin atajos, sin compromisos. Cada pan es artesanal, cada carne es fresca y cada salsa la hacemos nosotros. PROVECHO!!</p>
+      
+      
+      <a href="#menu" class="btn__hero">Ver Nuestro Menú</a>
+    </div>
+   
+  </div>
+</section>
+  
+  <section class="menu" id="menu">
+  <div class="menu__container">
+    <h2 class="menu__titulo">Nuestro Menú</h2>
+    <p class="menu__subtitulo">Ingredientes frescos, sabor que no olvidás</p>
+
+    <div class="menu__tabs">
+      <button class="menu__tab activo" onclick="filtrarMenu('burgers', this)">Burgers</button>
+      <button class="menu__tab" onclick="filtrarMenu('sides', this)">Acompañamientos</button>
+      <button class="menu__tab" onclick="filtrarMenu('bebidas', this)">Bebidas</button>
+    </div>
+
+    <div class="menu__grid">
+
+      <div class="menu__card" data-cat="burgers">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600" alt="Rusty Clásica">
+        <div class="menu__num">01</div>
+        <div class="menu__body">
+          <div class="menu__tag">★ Más pedida</div>
+          <div class="menu__nombre">Rusty Clásica</div>
+          <div class="menu__desc">Carne 200g, queso cheddar, lechuga, tomate y salsa especial</div>
+          <div class="menu__footer">
+            <span class="menu__precio">₡5,500</span>
+            <button class="menu__btn">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__card" data-cat="burgers">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=600" alt="Double Rusty">
+        <div class="menu__num">02</div>
+        <div class="menu__body">
+          <div class="menu__tag"> Recomendada</div>
+          <div class="menu__nombre">Double Rusty</div>
+          <div class="menu__desc">Doble carne 400g, doble queso, bacon y salsa BBQ</div>
+          <div class="menu__footer">
+            <span class="menu__precio">₡7,800</span>
+            <button class="menu__btn">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__card" data-cat="burgers">
+        <img src="https://images.unsplash.com/photo-1586190848861-99aa4a171e90?w=600" alt="Rusty Picante">
+        <div class="menu__num">03</div>
+        <div class="menu__body">
+          <div class="menu__tag">Picante</div>
+          <div class="menu__nombre">Rusty Picante</div>
+          <div class="menu__desc">Carne 200g, jalapeños, queso pepper jack y sriracha</div>
+          <div class="menu__footer">
+            <span class="menu__precio">₡6,200</span>
+            <button class="menu__btn">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__card" data-cat="sides">
+        <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=600" alt="Papas Rusty">
+        <div class="menu__num">04</div>
+        <div class="menu__body">
+          <div class="menu__tag"> Clásico</div>
+          <div class="menu__nombre">Papas Rusty</div>
+          <div class="menu__desc">Papas fritas con condimento especial de la casa</div>
+          <div class="menu__footer">
+            <span class="menu__precio">₡2,500</span>
+            <button class="menu__btn">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__card" data-cat="sides">
+        <img src="https://images.unsplash.com/photo-1598679253544-2c97992403ea?w=600" alt="Aros de Cebolla">
+        <div class="menu__num">05</div>
+        <div class="menu__body">
+          <div class="menu__tag"> Crujiente</div>
+          <div class="menu__nombre">Aros de Cebolla</div>
+          <div class="menu__desc">Aros crujientes con salsa ranch</div>
+          <div class="menu__footer">
+            <span class="menu__precio">₡2,800</span>
+            <button class="menu__btn">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="menu__card" data-cat="sides">
+        <img src="../RESTAURANT PPAGE/img/burguer1.png" alt="Ensalada Rusty">
+        <div class="menu__num">06</div>
+        <div class="menu__body">
+          <div class="menu__tag"> Fresco</div>
+          <div class="menu__nombre">Basic Rusty</div>
+          <div class="menu__desc">Hojas verdes, tomate cherry y aderezo</div>
+          <div class="menu__footer">
+            <span class="menu__precio">₡2,200</span>
+            <button class="menu__btn">Pedir</button>
+          </div>
+        </div>
+      </div>
+
+      
+    </div>
+    <button class="btn__more_page3">ver mas
+  </div>
+</section>
+<div class="ticker__wrapper">
+  <div class="ticker__track">
+    <span>LAS MEJORES BURGERS DE GUANACASTE</span>
+    <span>★</span>
+    <span>SABOR QUE NO OLVIDÁS</span>
+    <span>★</span>
+    <span>LAS MEJORES BURGERS DE GUANACASTE</span>
+    <span>★</span>
+    <span>SABOR QUE NO OLVIDÁS</span>
+    <span>★</span>
+    <span>LAS MEJORES BURGERS DE GUANACASTE</span>
+    <span>★</span>
+    <span>SABOR QUE NO OLVIDÁS</span>
+    <span>★</span>
+  </div>
+</div>
+<section class="opiniones" id="opiniones">
+
+  <div class="opiniones__header">
+    <p class="opiniones__label">Google Reviews</p>
+    <h2 class="opiniones__titulo">Lo que dicen de nosotros</h2>
+    <div class="opiniones__rating-row">
+      <span class="opiniones__stars">★★★★★</span>
+      <span class="opiniones__num">5.0</span>
+      <span class="opiniones__total">· 128 reseñas</span>
+    </div>
+  </div>
+
+  <div class="opiniones__wrapper">
+    <div class="opiniones__outer">
+      <div class="opiniones__track" id="carrusel">
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#6b4226">C</div><div><div class="opinion__nombre">Carmen Flores</div><div class="opinion__fecha">hace 2 semanas</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">Me encantó la comida, buenísima calidad. Sobre todo la buena atención. 100% recomendado.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#c40303">R</div><div><div class="opinion__nombre">Rocío Orellana</div><div class="opinion__fecha">hace 1 mes</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">Todo muy bien y el servicio super bueno. Las papas están increíbles.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#1a6b3c">M</div><div><div class="opinion__nombre">Mauro M.</div><div class="opinion__fecha">hace 1 mes</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">Excelente atención y comida de primera. Se nota la dedicación en cada detalle.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#b5620a">A</div><div><div class="opinion__nombre">Agustina López</div><div class="opinion__fecha">hace 3 semanas</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">La hamburguesa es enorme y deliciosa. Precio muy justo para la calidad.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#4a1a8b">J</div><div><div class="opinion__nombre">José Ramírez</div><div class="opinion__fecha">hace 2 meses</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">Las mejores burgers de la zona. Los ingredientes frescos se notan claramente.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#0a6b6b">L</div><div><div class="opinion__nombre">Laura Quesada</div><div class="opinion__fecha">hace 3 meses</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">La double rusty es una locura de sabor. Precio justo para lo que ofrecen.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#8b1a1a">K</div><div><div class="opinion__nombre">Karen Solís</div><div class="opinion__fecha">hace 4 meses</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">Vine con toda la familia y quedamos muy satisfechos. Volvemos pronto.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+        <div class="opinion__card">
+          <div class="opinion__top"><div class="opinion__avatar" style="background:#1a3a8b">D</div><div><div class="opinion__nombre">Diego Mora</div><div class="opinion__fecha">hace 4 meses</div></div></div>
+          <div class="opinion__stars">★★★★★</div>
+          <div class="opinion__texto">El mejor lugar para comer burger en Guanacaste. Sin discusión alguna.</div>
+          <div class="opinion__footer"><span class="opinion__google">✓ Google</span><span class="opinion__verified">● Verificado</span></div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="opiniones__controles">
+      <button class="opiniones__flecha" id="flechaIzq">&#8592;</button>
+      <div class="opiniones__dots" id="dots"></div>
+      <button class="opiniones__flecha" id="flechaDer">&#8594;</button>
+    </div>
+  </div>
+
+</section>
+
+  <section class="contacto" id="contacto"></section>
+  <section class="contact__fly">
+    <div class="contact__container">
+      <p> TAMBIÉN LLEGAMOS A VOS · PEDÍ POR UBER EATS </p>
+      <div class="contact_cards "><img src="img/uberverde.png" alt=""></div>
+       <div class="contact_cards didi"><img src="img/didif.png" alt=""></div>r</div>
+    </div>
+  </section>
+<footer class="footer">
+  <div class="footer__split">
+
+    <!-- Izquierda roja -->
+    <div class="footer__left">
+      <div>
+        <a href="#inicio" class="footer__logo">
+          <img src="img/rustylogo.png" alt="Rusty Burguezz">
+          RUSTY BURGUEZZ
+        </a>
+        <p class="footer__desc">
+          Las mejores burgers de Guanacaste. Carne fresca, pan artesanal y salsas propias.
+        </p>
+      </div>
+      <div class="footer__redes">
+        <a href="#" class="footer__red">IG</a>
+        <a href="#" class="footer__red">FB</a>
+        <a href="#" class="footer__red">TK</a>
+        <a href="#" class="footer__red">WA</a>
+      </div>
+    </div>
+
+    <!-- Derecha negra -->
+    <div class="footer__right">
+      <div class="footer__col">
+        <h4 class="footer__titulo">Navegación</h4>
+        <ul class="footer__links">
+          <li><a href="#nosotros">Sobre Nosotros</a></li>
+          <li><a href="#menu">Nuestro Menú</a></li>
+          <li><a href="#opiniones">Opiniones</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+          <li><a href="#promociones">Promociones</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__titulo">Contacto</h4>
+        <ul class="footer__links">
+          <li>📍 Tamarindo, Guanacaste</li>
+          <li>📞 +506 8888-7777</li>
+          <li>🕐 Lun - Dom: 11am – 10pm</li>
+          <li>✉️ rusty@burguezz.com</li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Barra inferior -->
+  <div class="footer__bottom">
+    <p>© 2025 Rusty Burguerz|inview web services|Todos los derechos reservados.</p>
+    
+  </div>
+</footer>
+ 
+  <!-- MODAL -->
+<div class="modal__overlay" id="modalOverlay">
+  <div class="modal__box">
+    <button class="modal__close" id="modalClose">✕</button>
+    <div class="modal__header">
+      <h2>Únete a la familia</h2>
+      <p>Recibí descuentos exclusivos y participá en sorteos 🎁</p>
+    </div>
+    <form class="modal__form" id="modalForm">
+      <div class="form__group">
+        <label>Nombre</label>
+        <input type="text" id="inputNombre" placeholder="Tu nombre" required>
+      </div>
+      <div class="form__group">
+        <label>Correo</label>
+        <input type="email" id="inputCorreo" placeholder="tu@correo.com" required>
+      </div>
+      <button type="submit" class="modal__btn">Registrarme</button>
+    </form>
+    <p class="modal__success" id="modalSuccess">
+      ✅ ¡Listo! Te avisaremos de las próximas promociones.
+    </p>
+  </div>
+</div>
+ <script src="main.js" defer></script>
+</body>
+    
+</html>

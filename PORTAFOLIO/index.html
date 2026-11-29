@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ARENAL X</title>
+<link rel="stylesheet" href="./CSS/base.css">
+<link rel="stylesheet" href="./CSS/layout.css">
+<link rel="stylesheet" href="./CSS/components.css">
+<link rel="stylesheet" href="./CSS/sections.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+ 
+</head>
+
+<body>
+  <header class="header">
+    <nav class="nav">
+      <div class="nav__container">
+        <img src="./img/ICOINS/loggg.png">
+
+        <!-- selector idioma -->
+        <div class="nav_lang">
+        <div class="lang_custom" id="langSelector">
+
+  <div class="lang_selected">
+    <img src="https://flagcdn.com/w40/es.png">
+    <span>ES</span>
+  </div>
+
+  <ul class="lang_options">
+    <li data-value="es">
+      <img src="https://flagcdn.com/w40/es.png">
+      ES
+    </li>
+
+    <li data-value="en">
+      <img src="https://flagcdn.com/w40/us.png">
+      EN
+    </li>
+  </ul>
+
+</div>
+        </div>
+        <!-- BOTON HAMBURGUESA -->
+        <button class="nav__toggle" id="navToggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav_list">
+          <li class="nav__item"><a href="#" class="nav_link" data-i18n="nav.home">INICIO</a></li>
+          <li class="nav__item"><a href="./HTML/about.html" class="nav_link" data-i18n="nav.about">SOBRE NOSOTROS</a></li>
+          <li class="nav__item"><a href="#" class="nav_link" data-i18n="nav.contact">CONTACTANOS</a></li>
+          <li class="nav__item"><a href="#" class="nav_link" data-i18n="nav.help">PRECIOS</a></li>
+          <li class="nav__item"><a href="#" class="nav_link" data-i18n="nav.support">OYE</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!----------------------SLIDE---------------->
+<section class="hero">
+
+  <div class="hero__bg hero__bg--1"></div>
+  <div class="hero__bg hero__bg--2"></div>
+
+  <div class="hero__content">
+    <h1>
+      ENJOY THE BEST <br>
+      TOURS IN ARENAL X
+    </h1>
+
+    <div class="hero__actions">
+    <a class="btn--primary"> <span>BOOK NOW </span></a>
+
+    <a href="#video" class="hero__btn btn--secondary">
+  
+  <span class="text">Watch</span>
+</a>
+    </div>
+  </div>
+
+</section>
+  </header>
+  <main>
+   <section class="about-hero">
+
+  <div class="about-hero__container">
+
+    <!-- TEXTO -->
+    <div class="about-hero__info">
+
+      <span class="about-hero__tag">Rincón Travels</span>
+
+      <h2 class="about-hero__title">
+        ¿Dónde estamos?
+      </h2>
+
+      <div class="about-hero__line"></div>
+
+      <p class="about-hero__text">
+        La exuberante belleza del paisaje de La Fortuna, sus bosques,
+        la extensa variedad de actividades turísticas como canopy,
+        cabalgatas, rafting y senderismo, hacen de este destino uno de
+        los más importantes de Costa Rica.
+      </p>
+
+      <p class="about-hero__text">
+        Estamos en el volcán Arenal, rodeados de naturaleza para que
+        disfrutes una experiencia única.
+      </p>
+
+      <span class="about-hero__location">
+        La Fortuna, Costa Rica
+      </span>
+
+    
+<button class="btn btn--primary">
+  <span>Ver más</span>
+  
+</button>
+    </div>
+
+    <!-- IMAGEN -->
+    <div class="about-hero__media">
+      <img src="./img/ICOINS/double-atv-tour-la-fortuna.webp" alt="Vista Arenal">
+    </div>
+  </div>
+
+</section>
+
+ <div class="section-floating">
+  <h2>EXPERIENCIAS</h2>
+</div>
+
+<section class="tour-pro">
+
+  <svg class="tour-pro__bg" viewBox="0 0 1200 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+
+<!-- ARRIBA — estas son las que se ven azules -->
+<path d="M0,0 L0,200 Q150,320 300,240 Q450,160 600,280 Q750,380 900,260 Q1050,150 1200,220 L1200,0 Z"
+  fill="#000000" stroke="rgba(58,212,20,0.04)" stroke-width="1.5"/>
+<path d="M0,0 L0,120 Q200,260 400,180 Q600,100 800,200 Q1000,290 1200,150 L1200,0 Z"
+  fill="#000000" stroke="rgba(58,212,20,0.05)" stroke-width="1.5"/>
+<!-- MEDIO -->
+<path d="M0,380 Q300,300 600,360 Q900,420 1200,340 L1200,480 Q900,540 600,480 Q300,420 0,500 Z"
+  fill="rgba(3,6,9,0.3)" stroke="rgba(58,212,20,0.03)" stroke-width="1"/>
+
+<!-- ABAJO -->
+<path d="M0,900 L0,680 Q150,560 300,620 Q450,680 600,560 Q750,450 900,560 Q1050,650 1200,580 L1200,900 Z"
+  fill="rgba(3,6,10,0.5)" stroke="rgba(58,212,20,0.04)" stroke-width="1.5"/>
+<path d="M0,900 L0,740 Q200,660 400,710 Q600,760 800,680 Q1000,610 1200,690 L1200,900 Z"
+  fill="rgba(3,6,9,0.65)" stroke="rgba(58,212,20,0.05)" stroke-width="1.5"/>
+<path d="M0,900 L0,800 Q300,750 600,780 Q900,810 1200,760 L1200,900 Z"
+  fill="rgba(3,6,8,0.85)" stroke="rgba(58,212,20,0.06)" stroke-width="1.5"/>
+<path d="M0,900 L0,860 Q300,840 600,855 Q900,870 1200,845 L1200,900 Z"
+  fill="rgba(3,6,8,0.95)" stroke="rgba(58,212,20,0.07)" stroke-width="1.2"/>
+  </svg>
+ 
+
+
+  <!-- 1 -->
+  <div class="tour-pro__item">
+    <div class="tour-pro__image">
+      <div class="tour-slider">
+        <div class="tour-slides">
+          <img src="./img/imageRDLV.webp" alt="Aguas termales" class="active">
+          <img src="./img/ICOINS/arenal-volcano-hike.jpg" alt="">
+          <img src="./img/ICOINS/double-atv-tour-la-fortuna.webp" alt="">
+        </div>
+        <div class="tour-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-pro__card">
+      <h3>Aguas termales</h3>
+      <p>Relájate en aguas volcánicas rodeado de naturaleza. Lorem ipsum dolor, sit amet consectetur adipisicing elit. Laudantium aliquam a libero beatae assumenda optio nesciunt sequi quia eius, voluptas ex ut ab fugit! Necessitatibus vitae doloremque saepe! Odio, a!</p>
+      <button class="btn btn--secondary">
+
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+  </svg>
+
+  
+  <div class="text">
+    Ver mas
+  </div>
+
+</button>
+
+    </div>
+  </div>
+
+  <!-- 2 -->
+  <div class="tour-pro__item reverse">
+    <div class="tour-pro__image">
+      <div class="tour-slider">
+        <div class="tour-slides">
+          <img src="./img/ICOINS/lost-canyon-xpotours-costa-rica-834-1.jpg" class="active">
+          <img src="./img/ICOINS/FlexiPass-Blue-Pass_0006_DJI_0188.jpg">
+          <img src="./img/ICOINS/arenal-volcano-hike.jpg">
+        </div>
+        <div class="tour-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-pro__card">
+      <h3>Canopy extremo</h3>
+      <p>Vive la adrenalina cruzando la selva. Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque eum sunt cum temporibus? Voluptas fuga perspiciatis rerum inventore! Et odit ducimus, ullam iure eius cum tenetur labore reprehenderit temporibus atque!</p>
+      <button class="btn btn--secondary">
+
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+  </svg>
+
+  
+  <div class="text">
+    Ver mas
+  </div>
+
+</button>
+
+    </div>
+  </div>
+
+  <!-- 3 -->
+  <div class="tour-pro__item">
+    <div class="tour-pro__image">
+      <div class="tour-slider">
+        <div class="tour-slides">
+          <img src="./img/ICOINS/arenal-volcano-hike.jpg" class="active">
+          <img src="./img/imageRDLV.webp">
+          <img src="./img/ICOINS/double-atv-tour-la-fortuna.webp">
+        </div>
+        <div class="tour-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-pro__card">
+      <h3>Cabalgatas</h3>
+      <p>Explora senderos naturales a caballo. Lorem ipsum dolor sit, amet consectetur adipisicing elit. In nemo dolorem dolores nihil aut labore? Voluptatem, qui. Quae incidunt itaque sint animi recusandae, corrupti similique blanditiis accusantium debitis quidem dolorum!</p>
+      <button class="btn btn--secondary">
+
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+  </svg>
+
+  
+  <div class="text">
+    Ver mas
+  </div>
+
+</button>
+
+    </div>
+  </div>
+
+  <!-- 4 -->
+  <div class="tour-pro__item reverse">
+    <div class="tour-pro__image">
+      <div class="tour-slider">
+        <div class="tour-slides">
+          <img src="./img/ICOINS/FlexiPass-Blue-Pass_0006_DJI_0188.jpg" class="active">
+          <img src="./img/ICOINS/lost-canyon-xpotours-costa-rica-834-1.jpg">
+          <img src="./img/ICOINS/arenal-volcano-hike.jpg">
+        </div>
+        <div class="tour-dots">
+          <span class="dot active" data-index="0"></span>
+          <span class="dot" data-index="1"></span>
+          <span class="dot" data-index="2"></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="tour-pro__card">
+      <h3>Cataratas</h3>
+      <p>Descubre cascadas escondidas en la selva. Lorem ipsum dolor sit amet consectetur adipisicing elit. Veniam culpa ipsa quod dolorum nobis, cupiditate doloremque maiores rerum dolor? Pariatur dolore assumenda modi blanditiis aperiam commodi. Minima commodi natus itaque?</p>
+      <button class="btn btn--secondary">
+
+  
+  <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
+    <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75"></path>
+  </svg>
+
+  
+  <div class="text">
+    Ver mas
+  </div>
+
+</button>
+
+    </div>
+  </div>
+
+</section>
+<section class="why">
+
+  <div class="why__container">
+
+    <!-- HEADER -->
+    <div class="why__header">
+      <span class="why__tag">Experiencias</span>
+
+      <h2 class="why__title">
+        ¿POR QUÉ <span>ELEGIRNOS?</span>
+      </h2>
+
+      <p class="why__subtitle">
+        Descubre por qué somos la mejor opción para vivir experiencias únicas en Costa Rica.
+      </p>
+    </div>
+
+    <!-- GRID -->
+    <div class="why__grid">
+
+      <article class="why__card">
+        <img src="./img/ICOINS/experto (1).png" alt="">
+        <h3>Guías expertos</h3>
+        <p>Equipo con experiencia real y conocimiento profundo de la zona.</p>
+      </article>
+
+      <article class="why__card">
+        <img src="./img/ICOINS/protect.png" alt="">
+        <h3>Seguridad garantizada</h3>
+        <p>Protocolos claros para garantizar tu bienestar en cada tour.</p>
+      </article>
+
+      <article class="why__card">
+        <img src="./img/ICOINS/la-mejor-experiencia-del-cliente.png" alt="">
+        <h3>Experiencias únicas</h3>
+        <p>Diseñamos aventuras adaptadas a tu estilo y nivel.</p>
+      </article>
+
+      <article class="why__card">
+        <img src="./img/ICOINS/grupo.png" alt="">
+        <h3>Grupos reducidos</h3>
+        <p>Atención personalizada para una experiencia más auténtica.</p>
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+ <div class="section-floating">
+    <h2>Paquetes destacados</h2>
+        <div class="packages__line"></div>
+
+</div>
+
+  <div class="packages__header">
+    
+  </div>
+
+<section class="packages">
+
+  <div class="packages__grid">
+
+    <!-- CARD 1 -->
+  <div class="package__card">
+
+  <img src="./img/ICOINS/double-atv-tour-la-fortuna.webp" alt="">
+
+  <!-- PRECIO -->
+  <span class="package__badge">$140</span>
+
+  <!-- POPULAR -->
+  <span class="package__badge package__badge--right">
+    Más popular
+  </span>
+
+  <div class="package__overlay">
+
+    <h3>Aventura total</h3>
+
+    <p>ATV + canopy + aguas termales</p>
+
+   
+    <!-- NUEVO BOTÓN -->
+    
+
+  </div>
+
+</div>
+
+    <!-- CARD 2 -->
+    <div class="package__card">
+      <img src="./img/ICOINS/arenal-volcano-hike.jpg" alt="Naturaleza premium">
+         <span class="package__badge">$140</span>
+          <span class="package__badge package__badge--right">
+    Más popular
+  </span>
+
+      <div class="package__overlay">
+        <h3>Naturaleza premium</h3>
+        <p>Caminata volcán + fauna + vistas únicas.</p>
+    
+      </div>
+    
+  </div>
+
+    <!-- CARD 3 -->
+    <div class="package__card">
+      <img src="./img/ICOINS/lost-canyon-xpotours-costa-rica-834-1.jpg" alt="Relax y aventura">
+       <span class="package__badge">$140</span>
+          <span class="package__badge package__badge--right">
+     Más popular
+  </span>
+
+      <div class="package__overlay">
+        <h3>Relax & aventura</h3>
+        <p>Termales + cabalgata + gastronomía.</p>
+         
+      </div>
+   
+
+  </div>
+</div>
+</section>
+<div class="ribbon-divider">
+  <svg viewBox="0 0 1200 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0,40 L1200,-40 L1200,90 L0,80 Z" fill="#000000" opacity="0"/>
+    <path d="M0,60 L1200,20 L1200,80 L0,80 Z" fill="#000000" opacity="0"/>
+  </svg>
+</div>
+<section class="contact-map">
+
+  <div class="contact-map__container">
+
+    <!-- TEXTO -->
+    <div class="contact-map__content">
+      <h2>¿ <span>Tienes alguna pregunta</span>?</h2>
+
+      <div class="contact-map__line"></div>
+
+      <p>
+        ¡No dudes en contactarnos! Nuestro equipo estará encantado de ayudarte
+        a planificar tu experiencia en Arenal.
+      </p>
+
+      <button class="btn btn--primary"> <span>ESCRIBENOS</span>
+</button>
+    </div>
+
+    <!-- MAPA -->
+    <div class="contact-map__map">
+      <iframe
+        src="https://www.google.com/maps?q=La+Fortuna+Costa+Rica&output=embed"
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+
+</section>
+  </main>
+
+<div class="fab">
+  <button class="fab-main" id="fabBtn">+</button>
+  <ul class="fab-options">
+
+  <li class="icon whatsapp">
+  <span class="tooltip">WhatsApp</span>
+
+  <svg viewBox="0 0 32 32" class="wa-icon">
+    <path d="M16 .4C7.5.4.6 7.3.6 15.8c0 2.8.7 5.5 2.1 7.9L.4 31.6l8.1-2.1c2.3 1.3 4.9 2 7.5 2 
+    8.5 0 15.4-6.9 15.4-15.4S24.5.4 16 .4zm0 28.1c-2.3 0-4.5-.6-6.4-1.7l-.5-.3-4.8 1.2 
+    1.3-4.7-.3-.5c-1.2-2-1.8-4.3-1.8-6.6 0-7 5.7-12.7 12.7-12.7S28.7 8.8 28.7 15.8 
+    23 28.5 16 28.5zm7-9.6c-.4-.2-2.4-1.2-2.7-1.3-.4-.1-.6-.2-.9.2s-1 1.3-1.2 
+    1.5c-.2.2-.5.3-.9.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.3-2.7-.2-.4 
+    0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.6.1-.2.1-.5 
+    0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.8c-.3 
+    0-.7.1-1 .4s-1.3 1.2-1.3 2.9 1.3 3.4 1.5 3.6c.2.2 
+    2.6 4 6.3 5.6.9.4 1.6.6 2.2.8.9.3 1.7.3 2.3.2.7-.1 
+    2.4-1 2.7-2 .3-1 .3-1.8.2-2-.1-.2-.4-.3-.8-.5z"/>
+  </svg>
+
+</li>
+   <li class="icon instagram">
+  <span class="tooltip">Instagram</span>
+
+  <svg class="ig-icon" viewBox="0 0 24 24">
+    <path d="M7.75 2C4.575 2 2 4.575 2 7.75v8.5C2 19.425 4.575 22 7.75 
+    22h8.5C19.425 22 22 19.425 22 16.25v-8.5C22 4.575 
+    19.425 2 16.25 2h-8.5zm0 2h8.5C18.216 4 20 5.784 
+    20 7.75v8.5c0 1.966-1.784 3.75-3.75 
+    3.75h-8.5C5.784 20 4 18.216 4 
+    16.25v-8.5C4 5.784 5.784 4 7.75 
+    4zm8.75 1.5a1.25 1.25 0 100 2.5 
+    1.25 1.25 0 000-2.5zM12 7a5 
+    5 0 100 10 5 5 0 000-10zm0 
+    2a3 3 0 110 6 3 3 0 010-6z"/>
+  </svg>
+
+</li>
+    <li class="icon facebook">
+  <span class="tooltip">Facebook</span>
+  <svg viewBox="0 0 320 512" class="fb-icon">
+    <path d="M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 
+    12.42-50.06 52.24-50.06h40.42V6.26S260.43 
+    0 225.36 0c-73.22 0-121.08 44.38-121.08 
+    124.72v70.62H22.89V288h81.39v224h100.17V288z"/>
+  </svg>
+</li>
+
+  </ul>
+</div>
+
+<footer class="footer">
+
+  <div class="footer__top">
+
+    <!-- TEL -->
+    <div class="footer__item">
+      <div class="footer__icon">
+        <!-- phone -->
+        <svg viewBox="0 0 24 24">
+          <path d="M6.6 10.8a15.1 15.1 0 006.6 6.6l2.2-2.2c.3-.3.8-.4 1.2-.2
+          1.3.5 2.6.7 4 .7.7 0 1.2.5 1.2 1.2V21c0 .7-.5 1.2-1.2 1.2
+          C10.5 22.2 1.8 13.5 1.8 2.4 1.8 1.7 2.3 1.2 3 1.2h3.6c.7 0
+          1.2.5 1.2 1.2 0 1.4.2 2.7.7 4 .1.4.1.9-.2 1.2l-2.2 2.2z"/>
+        </svg>
+      </div>
+      <p>+506 2479 1100</p>
+    </div>
+
+    <!-- UBICACIÓN -->
+    <div class="footer__item">
+      <div class="footer__icon">
+        <!-- location -->
+        <svg viewBox="0 0 24 24">
+          <path d="M12 2C8.1 2 5 5.1 5 9c0 5.3 7 13 7 13s7-7.7 7-13c0-3.9-3.1-7-7-7zm0 9.5
+          c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5S13.4 11.5 12 11.5z"/>
+        </svg>
+      </div>
+      <p>La Fortuna, Volcán Arenal</p>
+    </div>
+
+    <!-- EMAIL -->
+    <div class="footer__item">
+      <div class="footer__icon">
+        <!-- mail -->
+        <svg viewBox="0 0 24 24">
+          <path d="M2 4h20v16H2V4zm10 9L4 6v12h16V6l-8 7z"/>
+        </svg>
+      </div>
+      <p>info@arenalx.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <p>© 2026 INVIEW WEB SERVICES | TODOS LOS DERECHOS RESERVADOS | ARENAL X</p>
+  </div>
+
+</footer>
+  <script src="js/nav.js" defer></script>
+  <script src="js/slidesf.js" defer></script>
+  <script src="js/carrusel.js" defer></script>
+  <script src="js/dots.js" defer></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/language.js"></script>
+  <script src="js/fab.js" defer></script>
+  <script src="JS/footer.js" defer></script>
+
+</body>
+</html>

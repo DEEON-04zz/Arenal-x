@@ -1,0 +1,61 @@
+/* ===== RESET ===== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== ROOT (COLORES Y VARIABLES) ===== */
+:root {
+  --color-bg: #000000;
+  --color-primary: #9aff15;
+  --color-secondary: #3ad414;
+
+  --color-white: #ffffff;
+  --color-text: #cccccc;
+
+  --color-card: #030608;
+
+  --color-overlay: #000000b3;
+
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Montserrat", sans-serif;
+  background: var(--color-bg);
+  color: var(--color-text);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ===== IMÁGENES ===== */
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ===== LINKS ===== */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ===== LISTAS ===== */
+ul {
+  list-style: none;
+}
+
+/* ===== HEADINGS ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 800;
+  color: var(--color-white);
+}
+
+/* ===== TEXTO ===== */
+p {
+  color: var(--color-text);
+}
+

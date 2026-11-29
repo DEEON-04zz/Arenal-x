@@ -1,0 +1,583 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ===== FONDO ===== */
+.hero__bg {
+  position: absolute;
+  inset: 0;
+
+  background-size: cover;
+  background-position: center;
+    opacity: 0;
+     transition: opacity 1.2s ease;
+
+      animation: zoomHero 7s ease forwards;
+}
+/* ACTIVA */
+.hero__bg.active {
+  opacity: 1;
+  z-index: 1;
+}
+@keyframes zoomHero {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.15);
+  }
+}
+
+/* OVERLAY OSCURO */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0,0,0,0.45);
+  z-index: 2;
+  
+}
+
+/* ===== CONTENIDO ===== */
+.hero__content {
+  position: relative;
+  z-index: 3;
+
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: #ffffffe7;
+}
+
+/* TITULO */
+.hero__content h1 {
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+/* BOTONES */
+.hero__actions {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+}
+
+.about-hero {
+  position: relative;
+  padding: 6rem 2rem;
+
+  background: url('../img/ICOINS/mistico-park-arenal-volcano-img5-1024x576.webp') center/cover no-repeat;
+}
+
+/* OVERLAY */
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    #000000fa,
+    #000000d8
+  );
+}
+
+/* ===== CONTAINER ===== */
+
+.about-hero__container {
+  position: relative;
+  z-index: 2;
+  border-radius: 24px;
+  max-width: 1400px;
+  height: 90vh;
+  margin: 0 auto;
+  padding: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* ===== INFO ===== */
+
+.about-hero__info {
+  color: #fff;
+}
+
+.about-hero__tag {
+  font-size: 13px;
+  color: #c8ffd6;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.about-hero__title {
+  font-size: 38px;
+  color: #fcfcfc;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+/* ===== INFO ===== */
+
+.about-hero__info {
+  color: #fff;
+}
+
+.about-hero__tag {
+  font-size: 13px;
+  color: #c8ffd6;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.about-hero__title {
+  font-size: 38px;
+}
+
+.about-hero__info {
+  color: #fff;
+}
+
+.about-hero__tag {
+  font-size: 13px;
+  color: #c8ffd6;
+  margin-bottom: 10px;
+  display: inline-block;
+}
+
+.about-hero__title {
+  font-size: 38px;
+  color: #fcfcfc;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.about-hero__line {
+  width: 200px;
+  height: 4px;
+  background: #73fc19;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.about-hero__text {
+  line-height: 1.7;
+  margin-bottom: 15px;
+  color: rgba(224, 223, 223, 0.9);
+}
+
+.about-hero__location {
+  display: block;
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.about-hero__media img {
+  width: 100%;
+  border-radius: 12px;
+  height: 600px;
+}
+
+.tour-pro {
+  width: 100%;
+  padding: 6rem 2rem;
+   background-color: #0000;
+   position: relative;
+  overflow: hidden;
+}
+.tour-pro__bg {
+  position: absolute;
+  top: 0;           
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Overlay oscuro arriba */
+.tour-pro::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0.4) 0%, transparent 40%);
+  z-index: 0;
+}
+
+/* Contenido siempre encima */
+.tour-pro__item,
+.tour-pro__item.reverse,
+.section-header,
+.section-floating {
+  position: relative;
+  z-index: 1;
+}
+.tour-pro__title {
+  font-size: 38px;
+  color: #fcfcfc;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+.tour-pro__line {
+  width: 200px;
+  height: 4px;
+}
+/* ===== ITEM ===== */
+.tour-pro__item {
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto 8rem;
+}
+/* ===== IMAGEN ===== */
+.tour-pro__image {
+  width: 53%; /* 🔥 CLAVE (no 100%) */
+  height: var(--img-height, 460px);
+  overflow: hidden;
+  border-radius: 14px;
+  transform: translateX(-45px)
+}
+.tour-pro__card {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%) translateX(35px); /* 👈 ESTE ES EL TRUCO */
+  width: 700px; /* 🔥 ajustado */
+  height: 390px;
+  padding: 65px;
+  background: #030608;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+}
+/* ===== REVERSE ===== */
+.tour-pro__item.reverse .tour-pro__image {
+  margin-left: auto;
+  transform: translateX(40px);
+}
+.tour-pro__item.reverse .tour-pro__card {
+  left: 0;
+  right: auto;
+    transform: translateY(-50%) translateX(-27px);
+}
+/* ===== TEXTO ===== */
+.tour-pro__card h3 {
+  font-size: 28px;
+  color: #fff;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+.tour-pro__card p {
+  font-size: 16px;
+  color: #ccc;
+  line-height: 1.6;
+}
+.tour-pro__card .btn--secondary {
+  font-size: 11px;
+  background-color: #70e721;
+  margin: 35px -4px;
+  height: 50px;
+  text-decoration: none;
+}
+
+.why {
+  position: relative;
+  padding: 6rem 2rem;
+background:url(../img/Arenal.jpg) center/cover no-repeat;
+}
+
+.why::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:linear-gradient(#000000e5, #000000bb);
+
+  z-index: 0;
+}
+.why__container,
+.why__header,
+.why__grid {
+  position: relative;
+  z-index: 1;
+}
+
+
+/* CONTAINER */
+
+.why__container {
+  max-width: 1200px;
+  height: 80vh;
+  margin: 0 auto;
+}
+
+/* ===== HEADER ===== */
+
+.why__header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.why__tag {
+  color: #9aff15;
+  font-size: 12px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.why__title {
+  font-size: 35px;
+  font-weight: 800;
+  color: #fff;
+  margin: 10px 0;
+  
+}
+
+.why__title span {
+  color: #eeeeee;
+}
+
+.why__subtitle {
+  color: #ffffff8c;
+  max-width: 600px;
+  margin: 20px auto;
+  line-height: 1.9;
+  font-weight: 600;
+  
+}
+
+/* ===== GRID ===== */
+
+.why__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+/* ===== CARD ===== */
+.why__card {
+  position: relative;
+
+  background: #030508;
+  padding: 4rem 2rem;
+  border-radius: 20px;
+
+  text-align: center;
+  border: 1px solid rgba(58, 212, 20, 0.08);
+  transition: 0.4s ease;
+  overflow: hidden;
+  z-index: 2;
+}
+.why__card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 0%;
+  height: 3px;
+  background: #45df1f;
+  transition: 0.4s;
+}
+
+.why__card:hover::before {
+  width: 60%;
+}
+/* HOVER */
+
+.why__card:hover {
+  transform: translateY(-10px);
+
+  border-color: rgba(58, 212, 20, 0.3);
+
+  box-shadow:
+    0 20px 50px rgba(0,0,0,0.7),
+    0 0 25px rgba(58, 212, 20, 0.15);
+}
+/* ICON */
+
+.why__card img {
+  width: 35px;
+  margin-bottom: 0.5rem;
+  margin-left: 90px;
+  
+  filter: brightness(0) invert(1);
+}
+
+
+.why__card h3 {
+  color: #9aff15;
+  font-size: 15px;
+  margin-bottom: 10px;
+  z-index: 2;
+}
+
+.why__card p {
+  color: #ffffffb7;
+  font-size: 15px;
+  line-height: 1.6;
+  font-weight: 300;
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 5rem;
+}
+
+
+.section-header__title {
+  font-size: px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #bed8c2; /* porque tu fondo es oscuro */
+}
+
+.section-header__line {
+  width: 120px;
+  height: 6px;
+  margin: 15px auto 0;
+  background: #3ad414; /* tu verde */
+  border-radius: 10px;
+  position: relative;
+}
+
+/* EFECTO EXTRA (como el de la imagen) */
+
+.section-header__line::before {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 6px;
+  background: #9aff15;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 10px;
+}
+.section-floating {
+  position: relative;
+  max-width: 600px;
+  margin: -60px auto 0; /* 🔥 esto lo sube encima */
+  z-index: 10;
+  padding: 1.5rem 2rem;
+  border-radius: 15px;
+  background: #000000;
+  backdrop-filter: blur(10px);
+  text-align: center;
+}
+
+.section-floating h2 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #fff, #9aff15);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.packages {
+  padding: 6rem 2rem;
+  background:linear-gradient(#0000009f,#030303b6) ;
+  text-align: center;
+}
+
+.packages__header h2 {
+  font-size: 42px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.packages__line {
+  width: 190px;
+  height: 5px;
+  background: #45db1f;
+  margin: 10px auto 20px;
+  border-radius: 10px;
+}
+
+.packages__header p {
+  color: #ffffffc2;
+  max-width: 600px;
+  margin: 0 auto 0;
+  font-size: 20px;
+}
+
+.packages__grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 2rem;
+}
+.packages {
+  padding-bottom: 0;
+}
+.ribbon-divider {
+  display: block;
+  margin-top: -2px; /* elimina el gap entre secciones */
+  line-height: 0;
+}
+
+.ribbon-divider svg {
+  width: 100%;
+  height: 80px;
+  display: block;
+}
+.ribbon-divider svg path {
+  fill: #040c11; /* cámbialo al color exacto de tu contact-map */
+}
+.contact-map {
+  padding: 6rem 2rem;
+  background: linear-gradient(
+    #02080c,
+    #000000e1
+  );}
+.contact-map__container {
+  max-width: 100%;
+  margin: 0 auto;
+  border: 1px solid transparent;
+  border-radius: 22px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+  padding: 38px;
+}
+.contact-map__content span {
+  color: white;
+}
+.contact-map__content h2 {
+  font-size: 40px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #86f122;
+  margin-bottom: 10px;
+}
+.contact-map__line {
+  width: 60px;
+  height: 6px;
+  background: #34c740;
+  border-radius: 10px;
+  margin: 15px 0;
+}
+.contact-map__content p {
+  color: #9e9d9d;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.contact-map__map {
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+.contact-map__map iframe {
+  width: 100%;
+  height: 450px;
+  border-radius: 14px;
+}
