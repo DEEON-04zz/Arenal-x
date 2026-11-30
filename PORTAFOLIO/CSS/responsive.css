@@ -4,6 +4,15 @@
    Breakpoints: 1100 · 900 · 768 · 560
    ========================================================= */
 
+/* ---------- Zoom por defecto en escritorio (equivale a tener el navegador al 90 %) ----------
+   Cambie --zoom-pagina para ajustarlo: 1 = 100 %, .9 = 90 %, .85 = 85 % ... */
+@media (min-width: 1100px) {
+  :root { --zoom-pagina: .9; }
+  html { zoom: var(--zoom-pagina); }
+  /* con zoom, 100vh queda más corto: lo compensamos para que el hero siga llenando la pantalla */
+  .hero { height: calc(100vh / var(--zoom-pagina)); }
+}
+
 /* ---------- Botón "Watch" del hero: azul, hover blanco (todas las pantallas) ---------- */
 .hero .hero__btn.btn--secondary {
   background: linear-gradient(#2f80ff, #1558d6);
