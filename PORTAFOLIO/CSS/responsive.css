@@ -4,6 +4,11 @@
    Breakpoints: 1100 · 900 · 768 · 560
    ========================================================= */
 
+/* ---------- Botón expandible de redes: SIEMPRE a la izquierda (escritorio y celular) ---------- */
+.fab { left: 25px; right: auto; }
+.fab-options { left: 0; right: auto; align-items: flex-start; }
+.tooltip { right: auto; left: 65px; }          /* el texto sale hacia la derecha del icono */
+
 /* ---------- Zoom por defecto en escritorio (equivale a tener el navegador al 90 %) ----------
    Cambie --zoom-pagina para ajustarlo: 1 = 100 %, .9 = 90 %, .85 = 85 % ... */
 @media (min-width: 1100px) {
