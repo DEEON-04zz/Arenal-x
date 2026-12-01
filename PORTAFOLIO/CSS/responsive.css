@@ -20,16 +20,16 @@
 
 /* ---------- Botón "Watch" del hero: azul, hover blanco (todas las pantallas) ---------- */
 .hero .hero__btn.btn--secondary {
-  background: linear-gradient(#2f80ff, #1558d6);
+  background: linear-gradient(#09172e, #091b3b);
   color: #fff;
-  border: 2px solid #2f80ff;
+  border: none;
   box-shadow: 0 8px 22px rgba(21, 88, 214, .35);
   transition: background .3s ease, color .3s ease, border-color .3s ease, transform .3s ease, box-shadow .3s ease;
 }
 .hero .hero__btn.btn--secondary:hover,
 .hero .hero__btn.btn--secondary:focus-visible {
   background: #fff;
-  color: #1558d6;
+  color: #0a1427;
   border-color: #fff;
   transform: translateY(-2px);
   box-shadow: 0 10px 26px rgba(255, 255, 255, .25);

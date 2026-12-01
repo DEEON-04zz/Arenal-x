@@ -85,7 +85,7 @@
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    #000000fa,
+    #000000dc,
     #000000d8
   );
 }
@@ -256,7 +256,7 @@
   width: 700px; /* 🔥 ajustado */
   height: 390px;
   padding: 65px;
-  background: #030608;
+  background: #071427;
   border-radius: 12px;
   box-shadow: 0 20px 40px rgba(0,0,0,0.5);
 }
