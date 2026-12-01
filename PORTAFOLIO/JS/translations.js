@@ -15,7 +15,7 @@ const translations = {
     hero: {
       title: "DISFRUTA LOS MEJORES <br>TOURS EN ARENAL X",
       book: "RESERVA AHORA",
-      watch: "VER VIDEO"
+      watch: "VER "
     },
 
     about: {
